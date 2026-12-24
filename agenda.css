@@ -1,0 +1,41 @@
+/* Lo propio de la agenda. Los colores y las letras vienen de estilos.css. */
+header { height: auto; }
+header div { max-width: 40rem; padding: 1.25rem; }
+header p { margin-bottom: .125rem; }
+h1 { max-width: none; font-size: 2rem; }
+main { max-width: 40rem; padding-top: 1.25rem; }
+section { margin-bottom: 2.25rem; }
+h2 { margin: 0 0 .5rem; font-size: 1.5rem; line-height: 1.2; }
+.nota { margin: 0 0 .75rem; color: var(--texto-suave); }
+
+/* Un turno: la hora a la izquierda y lo demás al lado */
+.turno { display: grid; grid-template-columns: 4.5rem 1fr auto; gap: .25rem .75rem; align-items: center; padding: .875rem 0; border-bottom: 1px solid var(--linea); }
+.hora { font-size: 1.125rem; font-weight: 600; font-variant-numeric: tabular-nums; }
+.hora small { display: block; white-space: nowrap; font-size: .875rem; font-weight: 400; color: var(--texto-suave); }
+.quien b { display: block; font-weight: 600; }
+.quien span { display: block; font-size: .9375rem; color: var(--texto-suave); }
+.quien .falta { color: #7c2d12; font-weight: 500; }
+
+/* Botones chicos, al costado del turno */
+.accion { width: auto; min-height: 2.75rem; margin: 0; padding: .5rem 1rem; font-size: 1rem; display: inline-flex; align-items: center; justify-content: center; border-radius: 12px; background: var(--principal); color: #fff; font-weight: 600; text-decoration: none; }
+.accion.suave { background: var(--principal-claro); color: var(--principal-oscuro); }
+@media (hover: hover) {
+  .accion:hover { background: var(--principal-oscuro); }
+  .accion.suave:hover { background: var(--principal-medio); }
+}
+
+/* El formulario para marcar se abre abajo del turno */
+.turno form { grid-column: 1 / -1; display: block; margin-top: .5rem; padding: 1rem; border-radius: 16px; background: var(--acento-claro); }
+.dos { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; margin: 0; }
+.dos .opcion > span { justify-content: center; min-height: 3rem; border-radius: 12px; background: #fff; font-weight: 600; }
+.cobrado { display: block; margin-top: 1rem; font-weight: 500; }
+.cobrado input { display: block; width: 100%; min-height: 3rem; margin-top: .25rem; padding: .5rem .875rem; border: 1px solid var(--acento); border-radius: 12px; background: #fff; color: inherit; font: inherit; }
+.cobrado input:focus-visible { outline: 3px solid var(--acento); outline-offset: 2px; }
+.turno form button { margin-top: 1rem; }
+
+.comision { padding: 1.25rem; border-radius: 16px; background: var(--acento-claro); }
+.comision dl div:last-child { border-bottom: 0; }
+.comision .nota { margin: .5rem 0 0; color: var(--acento-oscuro); font-size: .9375rem; }
+
+#aviso { padding: 0 0 1rem; }
+#aviso.error { margin: 0 0 1.25rem; padding: .875rem 1rem; }

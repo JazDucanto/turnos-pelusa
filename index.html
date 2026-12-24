@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reservá tu turno</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header>
+    <!-- La ilustración es un archivo aparte: para otro negocio se reemplaza imagen.svg. El fondo sale del color principal. -->
+    <img src="imagen.svg" alt="">
+    <div>
+      <p id="negocio">&nbsp;</p>
+      <h1>Reservá tu turno</h1>
+    </div>
+  </header>
+
+  <main>
+    <!-- Cada paso aparece cuando se completó el anterior. De eso se ocupa app.js. -->
+    <form id="formulario" hidden>
+      <div id="pasos">
+        <fieldset>
+          <legend id="pregunta-servicios"></legend>
+          <div id="servicios" class="lista"></div>
+          <!-- app.js ubica esta caja debajo del servicio elegido. -->
+          <div id="extras" hidden>
+            <label id="caja-variante">
+              <input type="checkbox" id="con-variante" role="switch"> <span></span>
+            </label>
+            <p id="nota-senia"></p>
+          </div>
+        </fieldset>
+
+        <fieldset id="paso-profesional" hidden>
+          <legend>¿Con quién?</legend>
+          <div id="profesionales" class="personas"></div>
+        </fieldset>
+
+        <fieldset id="paso-dia" hidden>
+          <legend>¿Qué día?</legend>
+          <div id="dias" class="calendario"></div>
+        </fieldset>
+
+        <fieldset id="paso-hora" hidden>
+          <legend>¿A qué hora?</legend>
+          <div id="horas"></div>
+        </fieldset>
+      </div>
+
+      <section id="turno">
+        <h2>Tu turno</h2>
+        <dl id="resumen"></dl>
+        <div id="paso-datos" hidden>
+          <label for="nombre">Nombre y apellido</label>
+          <input id="nombre" autocomplete="name" maxlength="60" required>
+          <label for="telefono">Teléfono</label>
+          <input id="telefono" type="tel" autocomplete="tel-national" required aria-describedby="ayuda-telefono">
+          <p id="ayuda-telefono">Con código de área, sin 0 y sin 15.</p>
+          <button id="reservar">Reservar</button>
+        </div>
+      </section>
+    </form>
+
+    <!-- Va al final para que se lea justo dondel cliente está mirando. -->
+    <p id="aviso" role="status">Cargando…</p>
+
+    <section id="listo" tabindex="-1" hidden></section>
+  </main>
+
+  <script src="config.js"></script>
+  <script src="comun.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

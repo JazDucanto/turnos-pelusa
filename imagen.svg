@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 826" preserveAspectRatio="xMaxYMax meet">
+  <!-- Sin fondo: se ve el color principal del negocio. -->
+  <circle cx="640" cy="520" r="250" fill="#fff" opacity=".1"/>
+  <rect x="470" y="350" width="340" height="330" rx="28" fill="#fff" opacity=".95"/>
+  <path d="M470 440v-62a28 28 0 0 1 28-28h284a28 28 0 0 1 28 28v62z" fill="#fff"/>
+  <path d="M470 440h340" stroke="#000" stroke-opacity=".18" stroke-width="4"/>
+  <g stroke="#fff" stroke-width="18" stroke-linecap="round"><path d="M550 322v52M730 322v52"/></g>
+  <g fill="#000" fill-opacity=".13"><rect x="506" y="474" width="50" height="42" rx="9"/><rect x="580" y="474" width="50" height="42" rx="9"/><rect x="654" y="474" width="50" height="42" rx="9"/><rect x="728" y="474" width="50" height="42" rx="9"/><rect x="506" y="540" width="50" height="42" rx="9"/><rect x="728" y="540" width="50" height="42" rx="9"/><rect x="506" y="606" width="50" height="42" rx="9"/><rect x="580" y="606" width="50" height="42" rx="9"/></g>
+  <circle cx="654" cy="572" r="50" fill="#000" fill-opacity=".72"/>
+  <path d="M632 573l16 16 30-33" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

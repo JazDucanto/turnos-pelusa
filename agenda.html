@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Que los buscadores no la muestren y que ningún sitio reciba esta dirección. -->
+  <meta name="robots" content="noindex">
+  <meta name="referrer" content="no-referrer">
+  <title>Agenda</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="estilos.css">
+  <link rel="stylesheet" href="agenda.css">
+</head>
+<body>
+  <header>
+    <div>
+      <p id="negocio">&nbsp;</p>
+      <h1 id="titulo">Agenda</h1>
+    </div>
+  </header>
+  <main>
+    <p id="aviso" role="status">Cargando…</p>
+    <!-- Lo dibuja agenda.js con lo que contesta el script. Acá no hay ningún dato. -->
+    <div id="contenido"></div>
+  </main>
+  <script src="config.js"></script>
+  <script src="comun.js"></script>
+  <script src="agenda.js"></script>
+</body>
+</html>
